@@ -2,7 +2,7 @@
 
 Forecasting the next-day Air Pollution Standard Index (ISPU) in Jakarta using SimpleRNN and LSTM, compared against a persistence baseline.
 
-**Notebook:** `RNN_LSTM_Jakarta_ISPU_Kaggle.ipynb` | **Open in Colab:** `https://www.kaggle.com/datasets/senadu34/air-quality-index-in-jakarta-2010-2021`
+**Notebook:** `RNN_LSTM_Jakarta_ISPU_Kaggle.ipynb` | **Open in Colab:** https://www.kaggle.com/datasets/senadu34/air-quality-index-in-jakarta-2010-2021](https://colab.research.google.com/drive/1nQTVGdTWw0kQeAqDr8nh9Q6wFoMZsnOX#scrollTo=40da226d`
 
 ---
 
